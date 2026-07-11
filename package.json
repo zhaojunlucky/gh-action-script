@@ -1,12 +1,11 @@
 {
   "name": "gh",
   "version": "1.0.0",
+  "packageManager": "yarn@4.12.0",
   "scripts": {
     "test": "jest"
   },
   "type": "module",
-  "devDependencies": {
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
